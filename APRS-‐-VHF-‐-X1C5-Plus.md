@@ -7,7 +7,7 @@ I've read [x1c3tool](https://github.com/Mihara/x1c3tool) can be used to interfac
 
 Not much to the initial programming.<br>
 
-Notes:<br><br>
+Notes:
 <pre>
 SSID RECOMMENDATIONS:  It is very convenient to other mobile 
 operators or others looking at callsigns flashing by, to be able to 
@@ -40,5 +40,5 @@ both message and voice.  The -9's can be contacted by APRS message
 or by Voice on his frequency included in his beacon, or on Voice
 Alert if he is in simplex range.  The -12's are just moving Icons
 on the map and since they have no 2 way communication for ham radio
-they are not generally of routine interest to other operators.</pre><br>
-http://www.aprs.org/aprs11/SSIDs.txt
+they are not generally of routine interest to other operators.</pre>
+Source - <a href="http://www.aprs.org/aprs11/SSIDs.txt" target="_blank">http://www.aprs.org/aprs11/SSIDs.txt</a>
