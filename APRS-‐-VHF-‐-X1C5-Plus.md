@@ -41,4 +41,6 @@ or by Voice on his frequency included in his beacon, or on Voice
 Alert if he is in simplex range.  The -12's are just moving Icons
 on the map and since they have no 2 way communication for ham radio
 they are not generally of routine interest to other operators.</pre>
-Source - <a href="http://www.aprs.org/aprs11/SSIDs.txt" target="_blank">http://www.aprs.org/aprs11/SSIDs.txt</a>
+Source - <a href="http://www.aprs.org/aprs11/SSIDs.txt">http://www.aprs.org/aprs11/SSIDs.txt</a><br><br>
+
+Last Updated: Dec 2, 2023
