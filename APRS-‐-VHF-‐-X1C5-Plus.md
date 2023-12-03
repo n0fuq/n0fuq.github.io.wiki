@@ -1,12 +1,12 @@
 Purchased an X1C5 Plus (VHF model) Handheld APRS tracker with LCD screen. Will update this more once it's in my possession and I get to play with it.<br>
-<img src="https://github.com/n0fuq/n0fuq.github.io/assets/150860331/4378b546-a70f-4c02-8a4c-4f4f19ba7fdf" width="20%" height="20%" alt="stock X1C5 Plusimage"><br><br>
+<img src="https://github.com/n0fuq/n0fuq.github.io/assets/150860331/4378b546-a70f-4c02-8a4c-4f4f19ba7fdf" width="20%" height="20%" alt="stock X1C5 Plusimage"><br>
 
 Order Date: Nov 14, 2023<br>
-Received Date: Dec 1, 2023<br><br>
+Received Date: Dec 1, 2023<br>
 
-I've read [x1c3tool](https://github.com/Mihara/x1c3tool) can be used to interface with this radio from linux. Mihara also did an excellent job at creating [X1C3 APRS Tracker: The Missing Manual](https://github.com/Mihara/x1c3tool/blob/main/manual/manual.md). This is for the X1C5, but it appears to share many things with the X1C5 units.<br><br>
+I've read [x1c3tool](https://github.com/Mihara/x1c3tool) can be used to interface with this radio from linux. Mihara also did an excellent job at creating [X1C3 APRS Tracker: The Missing Manual](https://github.com/Mihara/x1c3tool/blob/main/manual/manual.md). This is for the X1C5, but it appears to share many things with the X1C5 units.<br>
 
-The unit arrived in a small package, with a USB-A to USB-C cable, the radio, a small antenna, and a sheet of paper with the URL to download the setup software, a link to the manual, and 1 screen shot of the software in action.<br><br>
+The unit arrived in a small package, with a USB-A to USB-C cable, the radio, a small antenna, and a sheet of paper with the URL to download the setup software, a link to the manual, and 1 screen shot of the software in action.<br>
 
 Scans of the instructions received:
 ![image](https://github.com/n0fuq/n0fuq.github.io/assets/150860331/5ce24054-ca67-481e-a6d9-0fb12c190e1b)
@@ -15,7 +15,7 @@ Scans of the instructions received:
 
 The .rar file uncompresses with a standalone .exe. I had to use a Windows computer to program the unit. (Side note: I was able to actually get the program to run with Wine on my Mac, however it does not seem to function.)<br>
 
-Not much to the initial programming, here is a screen shot of my settings.<br><br>
+Not much to the initial programming, here is a screen shot of my settings.<br>
 
 Notes:<br>
 There is a reset switch inside the unit not visible from the outside. If you take something small such as a toothpick, and place it inside the TTL EXT on the bottom of the unit, you can feel the "click" of the reset button being pressed.
@@ -52,6 +52,6 @@ or by Voice on his frequency included in his beacon, or on Voice
 Alert if he is in simplex range.  The -12's are just moving Icons
 on the map and since they have no 2 way communication for ham radio
 they are not generally of routine interest to other operators.</pre>
-Source - <a href="http://www.aprs.org/aprs11/SSIDs.txt">http://www.aprs.org/aprs11/SSIDs.txt</a><br><br>
+Source - <a href="http://www.aprs.org/aprs11/SSIDs.txt">http://www.aprs.org/aprs11/SSIDs.txt</a><br>
 
 Last Updated: Dec 3, 2023
