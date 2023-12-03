@@ -1,4 +1,4 @@
-Purchased an X1C5 Plus (VHF model) Handheld APRS tracker with LCD screen. Will update this more once it's in my possession and I get to play with it.<br>
+Purchased an [X1C5 Plus](https://www.venus-itech.com/product/x1c5-plus-aprs-tracker/) (VHF model) Handheld APRS tracker with LCD screen. The manufacturer site clearly states that they do NOT have any distributors or resellers on Aliexpress, Ebay, or Amazon. I did look at the knockoff units on Aliexpress, but a big reason I went with the main manufacturer is that they state the units have USB-C and it was practically the same price as the unofficial units.<br>
 <img src="https://github.com/n0fuq/n0fuq.github.io/assets/150860331/4378b546-a70f-4c02-8a4c-4f4f19ba7fdf" width="20%" height="20%" alt="stock X1C5 Plusimage"><br>
 
 Order Date: Nov 14, 2023<br>
