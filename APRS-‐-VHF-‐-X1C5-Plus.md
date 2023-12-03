@@ -12,7 +12,9 @@ Scans of the instructions received:
 ![image](https://github.com/n0fuq/n0fuq.github.io/assets/150860331/81d162f3-9009-48c2-b8f5-35ef7799a9f6)
 
 
-Not much to the initial programming.<br>
+The .rar file uncompresses with a standalone .exe. I had to use a Windows computer to program the unit. (Side note: I was able to actually get the program to run with Wine on my Mac, however it does not seem to function.)<br>
+
+Not much to the initial programming, here is a screen shot of my settings.<br>
 
 Notes:
 <pre>
