@@ -17,7 +17,8 @@ The .rar file uncompresses with a standalone .exe. I had to use a Windows comput
 
 Not much to the initial programming, here is a screen shot of my settings.<br><br>
 
-Notes:
+Notes:<br>
+There is a reset switch inside the unit not visible from the outside. If you take something small such as a toothpick, and place it inside the TTL EXT on the bottom of the unit, you can feel the "click" of the reset button being pressed.
 <pre>
 SSID RECOMMENDATIONS:  It is very convenient to other mobile 
 operators or others looking at callsigns flashing by, to be able to 
