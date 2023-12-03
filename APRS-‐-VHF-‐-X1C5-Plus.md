@@ -3,6 +3,7 @@ Purchased an X1C5 Plus (VHF model) Handheld APRS tracker with LCD screen. Will u
 
 Order Date: Nov 14, 2023<br>
 Received Date: Dec 1, 2023<br><br>
+
 I've read [x1c3tool](https://github.com/Mihara/x1c3tool) can be used to interface with this radio from linux. Mihara also did an excellent job at creating [X1C3 APRS Tracker: The Missing Manual](https://github.com/Mihara/x1c3tool/blob/main/manual/manual.md). This is for the X1C5, but it appears to share many things with the X1C5 units.<br><br>
 
 The unit arrived in a small package, with a USB-A to USB-C cable, the radio, a small antenna, and a sheet of paper with the URL to download the setup software, a link to the manual, and 1 screen shot of the software in action.<br><br>
@@ -14,7 +15,7 @@ Scans of the instructions received:
 
 The .rar file uncompresses with a standalone .exe. I had to use a Windows computer to program the unit. (Side note: I was able to actually get the program to run with Wine on my Mac, however it does not seem to function.)<br>
 
-Not much to the initial programming, here is a screen shot of my settings.<br>
+Not much to the initial programming, here is a screen shot of my settings.<br><br>
 
 Notes:
 <pre>
