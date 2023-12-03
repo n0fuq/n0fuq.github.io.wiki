@@ -18,7 +18,7 @@ The .rar file uncompresses with a standalone .exe. I had to use a Windows comput
 Not much to the initial programming, here is a screen shot of my settings.<br>
 
 Notes:<br>
-There is a reset switch inside the unit not visible from the outside. If you take something small such as a toothpick, and place it inside the TTL EXT on the bottom of the unit, you can feel the "click" of the reset button being pressed.
+I've had some issues with what appears like the unit is "freezing up". I reached out to the seller via e-mail and he told me to press the reset button; it inside the unit and not visible from the outside. If you take something small such as a toothpick, and place it inside the TTL EXT on the bottom of the unit, you can feel the "click" of the reset button being pressed. I've e-mailed him back asking for clarification as to what this button does; whether it is a "hard" (wipe the flash, go back to factory) or a "soft" (power cycle) reset. I'll update my notes once I hear back.
 <pre>
 SSID RECOMMENDATIONS:  It is very convenient to other mobile 
 operators or others looking at callsigns flashing by, to be able to 
