@@ -7,6 +7,11 @@ I've read [x1c3tool](https://github.com/Mihara/x1c3tool) can be used to interfac
 
 The unit arrived in a small package, with a USB-A to USB-C cable, the radio, a small antenna, and a sheet of paper with the URL to download the setup software, a link to the manual, and 1 screen shot of the software in action.<br><br>
 
+Scans of the instructions received:
+![image](https://github.com/n0fuq/n0fuq.github.io/assets/150860331/5ce24054-ca67-481e-a6d9-0fb12c190e1b)
+![image](https://github.com/n0fuq/n0fuq.github.io/assets/150860331/81d162f3-9009-48c2-b8f5-35ef7799a9f6)
+
+
 Not much to the initial programming.<br>
 
 Notes:
