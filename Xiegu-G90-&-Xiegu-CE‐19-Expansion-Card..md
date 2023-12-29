@@ -60,7 +60,7 @@ https://www.kk5jy.net/fldigi-build/
 
 *** Compile WSJT-X 2.1.0 From Source ***<br><br>
 This requires fortran compiler.<br>
-* ```sudo apt-get install gfortran```<br>
+* ```sudo apt-get install gfortran libfftw3-3 libfftw3-dev```<br>
 I read somewhere, can't remember where... that version <= 2.2.0 is preferred for Raspberry Pi because otherwise the decoding of CW sucks.<br>
 https://sourceforge.net/projects/wsjt/files/wsjtx-2.1.0/<br>
 Download the tarball; untar it.<br>
