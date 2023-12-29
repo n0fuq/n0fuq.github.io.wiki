@@ -58,7 +58,7 @@ Execute user code...
 * ```sudo apt-get install libfltk1.3-dev libjpeg62-turbo-dev libxft-dev libxinerama-dev libxcursor-dev libsndfile1-dev libsamplerate0-dev portaudio19-dev libusb-1.0-0-dev libpulse-dev libudev-dev texinfo```<br>
 https://www.kk5jy.net/fldigi-build/
 
-*** Compile WSJT-X 2.1.0 From Source ***<br>
+*** Compile WSJT-X 2.1.0 From Source ***<br><br>
 I read somewhere, can't remember where... that version <= 2.2.0 is preferred for Raspberry Pi because otherwise the decoding of CW sucks.<br>
 https://sourceforge.net/projects/wsjt/files/wsjtx-2.1.0/<br>
 Download the tarball; untar it.<br>
