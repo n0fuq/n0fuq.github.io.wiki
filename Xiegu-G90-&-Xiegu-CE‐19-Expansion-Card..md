@@ -20,6 +20,39 @@ Below: Instructions for compiling, but I had issues as it appears to want to mak
 *<s> ```make```</s><br>
 You can find an ARM64 binary at https://www.farnsworth.org/dale/g90updatefw/downloads/linux/arm64/<br>
 Xiegu firmware can be found on https://xiegu.eu/downloads/<br>
+<pre>
+daniel@raspberrypi:~/Downloads $ ./g90updatefw G90_DispUnit_Fw_V1.80.xgf /dev/serial/by-id/usb-FTDI_USB__-__Serial-if00-port0 
+> g90updatefw version 1.5
+> 1. Disconnect power cable from the radio.
+> 2. Reconnect power cable to the radio.
+> 3. Press the volume button and while holding it in,
+> 4. Press the power button until the radio begins erasing the existing firmware.
+
+> Waiting for 'Hit a key to abort' or '1.Update FW'...
+
+[removed whitespace]
+
+XG Bootloader(v2.0)
+1.Update FW
+2.Quit
+
+> Waiting for 'Wait FW file'...
+
+Erasing..100%
+Wait FW file...
+C
+
+> Uploading 130256 bytes.
+> ........................................
+> ........................................
+> ........................................
+> ........
+> Upload complete.
+
+Complete!
+
+Execute user code...
+</pre>
 
 
 *** INSTALL LIBHAM2 + FLDIGI + FLRIG ***<br>
