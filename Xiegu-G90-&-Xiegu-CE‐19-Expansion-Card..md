@@ -7,15 +7,12 @@ OS: Rapsbian Lite Buster - ARM64
 
 Computer Setup:
 * ```sudo & apt-get -y update && sudo apt-get -y upgrade```<br>
-* ```sudo apt-get -y install wsjtx fldigi flrig lightdm chirp```<br>
+* <s>```sudo apt-get -y install wsjtx fldigi flrig lightdm chirp```<br></s> - Dated Utils if using Raspbian 11.
 * ```sudo tasksel``` - Setup XFCE for display manager.<br>
-*  ```sudo raspi-config```, get everything setup the way you need/want and expand the filesystem. Reboot.<br>
+*  ```sudo raspi-config```, get everything setup the way you need/want and expand the filesystem.<br>
 
-Updating WSJTX from source - (Version 2.0.0 comes with Raspbian repository, now it's at 2.5.0+:<br>
-1) ```sudo apt-get -y remove wsjtx```<br>
-2) https://sourceforge.net/projects/wsjt/files/ - Download latest ARM64 dpkg that you want<br>
-3) ```sudo dpkg -i (WSJTX-ver-downloaded.dpkg)``` - File name will differ varying on what version was downloaded.
-
+*** INSTALL LIBHAM2 + FLDIGI + FLRIG ***<br>
+https://www.kk5jy.net/fldigi-build/
 
 CE-19 Expansion Card Wiring: (Screen shots from YouTube Video linked above)<br>
 ![image](https://github.com/n0fuq/n0fuq.github.io/assets/150860331/690f7bf4-4fdb-4b7a-9236-e7ad2035b9e6)
