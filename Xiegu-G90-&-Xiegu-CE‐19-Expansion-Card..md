@@ -11,6 +11,14 @@ Computer Setup:
 * ```sudo tasksel``` - Setup XFCE for display manager.<br>
 *  ```sudo raspi-config```, get everything setup the way you need/want and expand the filesystem.<br>
 
+*** Update Firmware ***<br>
+* ```sudo apt-get -y install golang```<br>
+* ```mkdir -p ~/Downloads/ && cd ~/Downloads```<br>
+* ```git clone https://github.com/DaleFarnsworth/g90updatefw.git```<br>
+* ```cd g90updatefw/```<br>
+* ```make```
+
+
 *** INSTALL LIBHAM2 + FLDIGI + FLRIG ***<br>
 * ```sudo apt-get install libfltk1.3-dev libjpeg62-turbo-dev libxft-dev libxinerama-dev libxcursor-dev libsndfile1-dev libsamplerate0-dev portaudio19-dev libusb-1.0-0-dev libpulse-dev libudev-dev texinfo```<br>
 https://www.kk5jy.net/fldigi-build/
