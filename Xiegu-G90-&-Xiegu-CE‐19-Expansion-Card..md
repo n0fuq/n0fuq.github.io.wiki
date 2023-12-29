@@ -7,7 +7,7 @@ OS: Rapsbian Lite Buster - ARM64
 
 Computer Setup:
 * ```sudo & apt-get -y update && sudo apt-get -y upgrade```<br>
-* <s>```sudo apt-get -y install wsjtx fldigi flrig lightdm chirp```<br></s> - Dated Utils if using Raspbian 11.
+* <s>```sudo apt-get -y install wsjtx fldigi flrig lightdm chirp```</s> - Dated Utils if using Raspbian 11. Better off compiling newer version of the software.
 * ```sudo tasksel``` - Setup XFCE for display manager.<br>
 *  ```sudo raspi-config```, get everything setup the way you need/want and expand the filesystem.<br>
 
