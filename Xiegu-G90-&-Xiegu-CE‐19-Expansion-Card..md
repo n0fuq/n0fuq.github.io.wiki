@@ -54,10 +54,22 @@ Complete!
 Execute user code...
 </pre>
 
-
 *** INSTALL LIBHAM2 + FLDIGI + FLRIG ***<br>
 * ```sudo apt-get install libfltk1.3-dev libjpeg62-turbo-dev libxft-dev libxinerama-dev libxcursor-dev libsndfile1-dev libsamplerate0-dev portaudio19-dev libusb-1.0-0-dev libpulse-dev libudev-dev texinfo```<br>
 https://www.kk5jy.net/fldigi-build/
+
+*** Compile WSJT-X 2.1.0 From Source ***<br>
+I read somewhere, can't remember where... that version <= 2.2.0 is preferred for Raspberry Pi because otherwise the decoding of CW sucks.<br>
+https://sourceforge.net/projects/wsjt/files/wsjtx-2.1.0/<br>
+Download the tarball; untar it.<br>
+<pre>
+cd wsjtx-2.1.0/
+mkdir build
+cd build/
+cmake ../
+sudo cmake install
+</pre>
+
 
 CE-19 Expansion Card Wiring: (Screen shots from YouTube Video linked above)<br>
 ![image](https://github.com/n0fuq/n0fuq.github.io/assets/150860331/690f7bf4-4fdb-4b7a-9236-e7ad2035b9e6)
