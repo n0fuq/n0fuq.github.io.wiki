@@ -16,7 +16,8 @@ CE-19 Expansion Card Wiring: (Screen shots from YouTube Video linked above)<br>
 ![image](https://github.com/n0fuq/n0fuq.github.io/assets/150860331/690f7bf4-4fdb-4b7a-9236-e7ad2035b9e6)
 ![image](https://github.com/n0fuq/n0fuq.github.io/assets/150860331/a57d080e-e884-46a3-8b60-158bc1037ccd)
 
-
-
+flrig:<br>
+![image](https://github.com/n0fuq/n0fuq.github.io/assets/150860331/47884057-9245-4f42-a963-c26316074f21)<br>
+Configure the left side, then click Init.
 
 Last Updated: Dec 28, 2023
