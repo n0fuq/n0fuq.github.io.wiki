@@ -6,7 +6,8 @@ Computer: Raspberry Pi 4 B - 4 GB RAM<br>
 OS: Rapsbian Lite Buster - ARM64
 
 Computer Setup:
-* ```sudo & apt-get -y update && sudo apt-get -y upgrade && sudo apt-get -y install wsjtx fldigi flrig lightdm chirp```<br>
+* ```sudo & apt-get -y update && sudo apt-get -y upgrade```<br>
+* ```sudo apt-get -y install wsjtx fldigi flrig lightdm chirp```<br>
 * ```sudo tasksel``` - Setup XFCE for display manager.<br>
 *  ```sudo raspi-config```, get everything setup the way you need/want and expand the filesystem. Reboot.<br>
 
