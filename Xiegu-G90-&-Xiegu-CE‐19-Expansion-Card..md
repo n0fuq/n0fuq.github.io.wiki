@@ -6,11 +6,9 @@ Computer: Raspberry Pi 4 B - 4 GB RAM<br>
 OS: Rapsbian Lite Buster - ARM64
 
 Computer Setup:
-1) ```sudo raspi-config```, get everything setup the way you need/want and expand the filesystem. Reboot.<br>
-2) ```sudo apt-get -y install wsjtx fldigi flrig lightdm chirp```<br>
-3) ```sudo tasksel``` - Setup XFCE for display manager.<br>
-4) ```sudo raspbi-config``` - Setup user/desktop auto login. setup VNCserver, and set VNC resolution.<br>
-5) ```sudo reboot``` - Have to reboot one final time, at this point the desktop should come up with VNC on boot and you can VNC into the computer.<br>
+* ```sudo & apt-get -y update && sudo apt-get -y upgrade && sudo apt-get -y install wsjtx fldigi flrig lightdm chirp```<br>
+* ```sudo tasksel``` - Setup XFCE for display manager.<br>
+*  ```sudo raspi-config```, get everything setup the way you need/want and expand the filesystem. Reboot.<br>
 
 Updating WSJTX from source - (Version 2.0.0 comes with Raspbian repository, now it's at 2.5.0+:<br>
 1) ```sudo apt-get -y remove wsjtx```<br>
