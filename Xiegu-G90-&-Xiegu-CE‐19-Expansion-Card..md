@@ -12,11 +12,14 @@ Computer Setup:
 *  ```sudo raspi-config```, get everything setup the way you need/want and expand the filesystem.<br>
 
 *** Update Firmware ***<br>
-* ```sudo apt-get -y install golang```<br>
-* ```mkdir -p ~/Downloads/ && cd ~/Downloads```<br>
-* ```git clone https://github.com/DaleFarnsworth/g90updatefw.git```<br>
-* ```cd g90updatefw/```<br>
-* ```make```
+Below: Instructions for compiling, but I had issues as it appears to want to make an AMD64 binary.<br>
+*<s> ```sudo apt-get -y install golang upx-cli```<br></s>
+*<s> ```mkdir -p ~/Downloads/ && cd ~/Downloads```<br></s>
+*<s> ```git clone https://github.com/DaleFarnsworth/g90updatefw.git```<br></s>
+*<s> ```cd g90updatefw/```<br></s>
+*<s> ```make```</s><br>
+You can find an ARM64 binary at https://www.farnsworth.org/dale/g90updatefw/downloads/linux/arm64/<br>
+Xiegu firmware can be found on https://xiegu.eu/downloads/<br>
 
 
 *** INSTALL LIBHAM2 + FLDIGI + FLRIG ***<br>
@@ -31,4 +34,4 @@ flrig:<br>
 ![image](https://github.com/n0fuq/n0fuq.github.io/assets/150860331/47884057-9245-4f42-a963-c26316074f21)<br>
 Configure the left side, then click Init.
 
-Last Updated: Dec 28, 2023
+Last Updated: Dec 29, 2023
