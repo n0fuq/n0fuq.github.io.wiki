@@ -1,9 +1,11 @@
-# 44.0.0.0/9
+You can read more about [AMPRNet](https://en.wikipedia.org/wiki/AMPRNet), however essentially it is IP addresses comprised of 44.0.0.0/9 and 44.128.0.0/10 which can be used by any licensed HAM operator.<br/><br/>
+
+### 44.0.0.0/9
 Network range		- 44.0.0.0 - 44.127.255.255<br/>
 Usable range		- 44.0.0.1 - 44.127.255.254<br/>
 Addresses in network	- 8388608<br/><br/>
 
-# 44.128.0.0/10
+### 44.128.0.0/10
 Network range		- 44.128.0.0 - 44.191.255.255<br/>
 Usable range		- 44.128.0.1 - 44.191.255.254<br/>
 Addresses in network	- 4194304<br/><br/>
